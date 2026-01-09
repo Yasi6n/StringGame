@@ -5,6 +5,7 @@ import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.TextField;
+import javafx.scene.image.Image;
 import javafx.scene.layout.*;
 import javafx.scene.paint.Color;
 import javafx.scene.text.Text;
@@ -96,6 +97,10 @@ public class GameView extends Pane {
         alert.setGraphic(null);
         alert.setTitle("Game Over");
         alert.setHeaderText("Final Score: " + finalScore);
+
+        Image icon = new Image(Objects.requireNonNull(getClass().getResourceAsStream("/img/string.png")));
+        Stage alertStage = (Stage) alert.getDialogPane().getScene().getWindow();
+        alertStage.getIcons().add(icon);
 
         alert.getDialogPane().getStylesheets().add(Objects.requireNonNull(getClass().getResource("/css/game.css")).toExternalForm());
         alert.getDialogPane().getStyleClass().add("alert");
