@@ -1,0 +1,36 @@
+.animation{
+    -fx-fill: #f6ac1a;
+    -fx-font-size: 10em;
+}
+
+.timer,.score,.word{
+    -fx-fill: #ffffff;
+    -fx-font-size: 10em;
+}
+
+.input{
+    -fx-font-size: 5em;
+    -fx-text-fill: #f6ac1a;
+    -fx-background-color: #19191b;
+}
+
+
+.alert, .alert .header-panel{
+    -fx-font-size: 2em;
+    -fx-text-fill: #ffffff;
+    -fx-background-color: #19191b;
+}
+
+.alert .header-panel .label{
+    -fx-font-size: 2.1em;
+    -fx-text-fill:  #f6ac1a;
+    -fx-alignment: center;
+}
+
+.button{
+    -fx-background-color: #141415;
+    -fx-border-color: #ffffff;
+    -fx-text-fill: #ffffff;
+    -fx-border-radius: 2em;
+    -fx-background-radius: 2em;
+}

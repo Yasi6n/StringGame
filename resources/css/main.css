@@ -1,0 +1,20 @@
+.play-button {
+    -fx-background-color: #3cdd06;
+    -fx-background-radius: 1em;
+    -fx-text-fill: #19191b;
+    -fx-font-size: 5em;
+    -fx-min-width: 10em;
+}
+
+.exit-button {
+    -fx-background-color: #9b2e2e;
+    -fx-background-radius: 1em;
+    -fx-text-fill: #19191b;
+    -fx-font-size: 5em;
+    -fx-min-width: 10em;
+}
+
+.string {
+    -fx-fill: #f6ac1a;
+    -fx-font-size: 10em;
+}
