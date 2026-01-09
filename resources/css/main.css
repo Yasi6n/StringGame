@@ -1,16 +1,24 @@
 .play-button {
     -fx-background-color: #3cdd06;
-    -fx-background-radius: 1em;
+    -fx-background-radius: 0.75em;
     -fx-text-fill: #19191b;
-    -fx-font-size: 5em;
+    -fx-font-size: 4.5em;
     -fx-min-width: 10em;
 }
 
 .exit-button {
     -fx-background-color: #9b2e2e;
-    -fx-background-radius: 1em;
+    -fx-background-radius: 0.75em;
     -fx-text-fill: #19191b;
-    -fx-font-size: 5em;
+    -fx-font-size: 4.5em;
+    -fx-min-width: 10em;
+}
+
+.settings {
+    -fx-background-color: #47484b;
+    -fx-background-radius: 0.75em;
+    -fx-text-fill: #19191b;
+    -fx-font-size: 4.5em;
     -fx-min-width: 10em;
 }
 

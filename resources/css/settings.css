@@ -1,0 +1,7 @@
+.back {
+    -fx-background-color: #47484b;
+    -fx-background-radius: 0.75em;
+    -fx-text-fill: #19191b;
+    -fx-font-size: 4em;
+    -fx-min-width: 10em;
+}

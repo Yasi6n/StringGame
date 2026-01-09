@@ -12,8 +12,10 @@ import java.util.Objects;
 public class StartScreenView extends BorderPane {
     private Button playButton;
     private Button exitButton;
+    private Button settingsButton;
     private StackPane stackPane;
     private Text stringGame;
+    private VBox buttonBox;
 
     public StartScreenView() {
         initialiseNodes();
@@ -30,22 +32,30 @@ public class StartScreenView extends BorderPane {
         exitButton = new Button("Exit");
         exitButton.getStyleClass().add("exit-button");
 
+        settingsButton = new Button("Settings");
+        settingsButton.getStyleClass().add("settings");
+
         stringGame = new Text("String Game");
         stringGame.getStyleClass().add("string");
+
+        buttonBox = new VBox();
 
         stackPane = new StackPane();
     }
 
     private void layoutNodes() {
 
-        stackPane.getChildren().addAll(stringGame,playButton,exitButton);
+        buttonBox.getChildren().addAll(playButton,settingsButton,exitButton);
+
+        stackPane.getChildren().addAll(stringGame,buttonBox);
 
         StackPane.setAlignment(stringGame,Pos.TOP_CENTER);
-        StackPane.setAlignment(playButton, Pos.CENTER);
-        StackPane.setAlignment(exitButton, Pos.BOTTOM_CENTER);
+        StackPane.setMargin(stringGame,new Insets(50,0,0,0));
 
-        StackPane.setMargin(playButton,new Insets(200,0,200,0));
-        StackPane.setMargin(exitButton,new Insets(200,0,200,0));
+        buttonBox.setSpacing(50);
+        buttonBox.setAlignment(Pos.BOTTOM_CENTER);
+
+        StackPane.setMargin(buttonBox,new Insets(0,0,100,0));
 
         setCenter(stackPane);
         setBackground(Background.fill(Color.rgb(25,25,27)));
@@ -57,5 +67,9 @@ public class StartScreenView extends BorderPane {
 
     Button getExitButton() {
         return exitButton;
+    }
+
+    Button getSettingsButton() {
+        return settingsButton;
     }
 }

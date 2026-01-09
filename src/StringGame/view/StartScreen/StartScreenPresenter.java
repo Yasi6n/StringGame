@@ -1,5 +1,7 @@
 package StringGame.view.StartScreen;
 
+import StringGame.view.SettingsScreen.SettingsScreenPresenter;
+import StringGame.view.SettingsScreen.SettingsScreenView;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import StringGame.view.Game.GamePresenter;
@@ -20,6 +22,15 @@ public class StartScreenPresenter {
 
             Stage currentStage = (Stage) view.getScene().getWindow();
             currentStage.setScene(new Scene(gameView));
+            currentStage.setFullScreen(true);
+        });
+
+        view.getSettingsButton().setOnAction(actionEvent -> {
+            SettingsScreenView settingsScreenView = new SettingsScreenView();
+            new SettingsScreenPresenter(settingsScreenView);
+
+            Stage currentStage = (Stage) view.getScene().getWindow();
+            currentStage.setScene(new Scene(settingsScreenView));
             currentStage.setFullScreen(true);
         });
 
